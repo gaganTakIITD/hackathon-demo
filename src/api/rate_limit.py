@@ -25,10 +25,10 @@ class _Bucket:
         self.tokens: float = BUCKET_CAPACITY
         self.last_refill: float = time.monotonic()
 
-    def consume(self) -> bool:
+    def consume(self, *, capacity: float = BUCKET_CAPACITY, rate: float = REFILL_RATE) -> bool:
         now = time.monotonic()
         elapsed = now - self.last_refill
-        self.tokens = min(BUCKET_CAPACITY, self.tokens + elapsed * REFILL_RATE)
+        self.tokens = min(capacity, self.tokens + elapsed * rate)
         self.last_refill = now
         if self.tokens >= 1:
             self.tokens -= 1
