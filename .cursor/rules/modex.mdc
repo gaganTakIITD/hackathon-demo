@@ -1,0 +1,9 @@
+---
+description: MoDeX memory for this repo
+alwaysApply: true
+---
+project_repo: modex_final_Test  |  developer_id: Gagan Tak  |  agent_tool: cursor
+
+- load_context({ project_repo: "modex_final_Test" }) at session start
+- log_decision after every significant choice
+- compress_context at session end

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "modex-memory": {
+      "command": "python",
+      "args": ["D:/modex_final_Test/modex_mcp/remote_client.py"],
+      "env": {
+        "MODEX_API_URL": "https://agentic-data-platform-979112189932.asia-south1.run.app",
+        "MODEX_API_KEY": "msk-9c59b11ea443de5db4cf4d9062e15d0a"
+      }
+    }
+  }
+}
